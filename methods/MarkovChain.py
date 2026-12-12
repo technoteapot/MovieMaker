@@ -39,7 +39,7 @@ class markov:
             data = data + data[:self.kLength]
             #now for the training loop:
             i = 0 #counter
-            for i in range(length)
+            for i in range(length):
                 #since this is a nested dictionary, it uses the current kgram to index into the the dictionary at that key, then gets the next character after it and adds 1 to the occurences of that character
                 self.MarkovModel[data[i:self.kLength + i]][data[i + self.kLength]] += 1
 
